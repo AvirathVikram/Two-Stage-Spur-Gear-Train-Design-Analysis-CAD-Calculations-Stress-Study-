@@ -1,0 +1,57 @@
+
+This repository presents the design and analysis of a two-stage spur gear train system. The project includes theoretical calculations, CAD modeling, and stress analysis to evaluate performance and structural integrity.
+
+## Objectives
+
+* Design a two-stage spur gear train system
+* Perform gear ratio, torque, and speed calculations
+* Develop CAD models for gears and assemblies
+* Conduct stress and strength analysis
+* Validate system performance
+
+## Features
+
+* Gear design calculations (module, number of teeth, pitch diameter)
+* Two-stage transmission system
+* CAD models of individual components and assemblies
+* Bending and contact stress analysis
+* Organized engineering documentation
+
+## Key Calculations
+
+* Gear ratio
+* Torque transmission
+* Speed reduction
+* Lewis bending equation
+* Contact stress using Hertzian theory
+
+## Tools and Software
+
+* CAD software (SolidWorks / Fusion 360 / CATIA)
+* MATLAB or Python (for calculations, if applicable)
+* Microsoft Excel (for tabulated analysis)
+
+## Project Structure
+
+```
+/CAD               - 3D models and assemblies  
+/Calculations      - Design calculations  
+/Analysis          - Stress analysis results  
+/Reports           - Documentation  
+```
+
+## Results
+
+* Achieved required speed reduction
+* Verified gear strength under applied loads
+* Validated CAD assembly for proper fit and function
+
+## Future Work
+
+* Dynamic simulation of gear motion
+* Material optimization
+* Lubrication and wear analysis
+* Automation of calculations using scripts
+
+
+                   
